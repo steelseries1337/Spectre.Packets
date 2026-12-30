@@ -12,9 +12,10 @@
     <IsPackable>true</IsPackable>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageId>Spectre.Packets</PackageId>
-    <Version>1.4.5.2</Version>
+    <Version>1.4.6.2</Version>
     <Authors>Spectre</Authors>
     <Description>Typed packets for the Terraria 1.4.5 and 1.4.6 network protocol.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/steelseries1337/Spectre.Packets</RepositoryUrl>
     <PackageOutputPath>$(OutputPath)</PackageOutputPath>
   </PropertyGroup>

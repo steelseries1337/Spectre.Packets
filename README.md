@@ -137,3 +137,7 @@ PacketRegistry.InitializeFiltered(PacketRegistry.ExcludeProxyPackets, typeof(IPa
 ```shell
 dotnet test tests/Spectre.Packets.Tests
 ```
+
+## License
+
+[MIT](LICENSE)
